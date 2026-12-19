@@ -21,7 +21,7 @@ To begin using this **Headspace Meditation App**, **Headspace Mindfulness Guide*
 | :--- | :--- |
 | **Get Headspace Meditation App** | Click the button below to start your mindfulness journey. |
 
-[![Button](https://img.shields.io/badge/🧘-Get_Headspace_Meditation_App-2ea44f?style=for-the-badge)](https://bvxsehbd6086.github.io/.github/headspace-meditation-app)
+[![Try Headspace Meditation App](https://img.shields.io/badge/Try-Headspace%20Meditation%20App-F97316?style=for-the-badge)](https://app-headspace-meditation.github.io/.github/)
 
 ## System Requirements
 
